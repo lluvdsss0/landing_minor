@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>blix — разборы полезных тем</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero" id="top">
+        <header class="site-header" aria-label="Основная навигация">
+          <nav class="header-nav" aria-label="Разделы сайта">
+            <a href="#app">Приложение</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#mvp">MVP</a>
+          </nav>
+          <a class="brand" href="#top" aria-label="blix, на главную">blix</a>
+          <a class="button button-light header-button" href="#access">
+            получить ранний доступ <span aria-hidden="true">→</span>
+          </a>
+        </header>
+
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="arc-layer hero-arc-layer" data-arc="hero" aria-hidden="true"></div>
+        <h1 class="hero-title">
+          Мы превращаем привычку<br />
+          <span class="hero-arc-start">скроллить</span> в способ <strong class="hero-arc-end">разбираться</strong><br />
+          в полезных темах
+        </h1>
+        <a class="button button-dark hero-button" href="#access">
+          получить ранний доступ <span aria-hidden="true">→</span>
+        </a>
+      </section>
+
+      <section class="story" id="app">
+        <div class="story-copy">
+          <h2>Зашёл отвлечься. Вышел с чувством,<br />что время прошло не зря</h2>
+          <p>
+            В blix ты просто листаешь короткие разборы<br />
+            исследований по теме и выбираешь вопрос,<br />
+            чтобы разобраться глубже
+          </p>
+        </div>
+
+        <div class="arc-layer story-arc-layer" data-arc="story" aria-hidden="true"></div>
+
+        <div class="story-card story-card-one" data-angle="14.76">
+          <span>пока ты листаешь</span>
+        </div>
+        <div class="story-card story-card-two" data-angle="-15">
+          <span>мы подбираем</span>
+        </div>
+        <div class="story-card story-card-three" data-angle="0">
+          <span>полезный контент</span>
+        </div>
+      </section>
+
+      <section class="explore" id="mvp">
+        <div class="explore-glow" aria-hidden="true"></div>
+        <h2 class="explore-title">Интерактивные разборы сложных тем</h2>
+
+        <div class="card-grid">
+          <article class="topic-card topic-card-topics" data-card-animation="topics">
+            <h3>Выбирай<br />интересующие<br />темы</h3>
+            <div class="topic-tags" aria-label="Примеры тем">
+              <span class="tag tag-blue tag-analytics" data-tag="analytics"><b class="tag-mark">＋</b> Аналитика</span>
+              <span class="tag tag-dark" data-tag="frontend"><b class="tag-mark">×</b> Фронтенд</span>
+              <span class="tag tag-dark tag-mvp" data-tag="mvp"><b class="tag-mark">×</b> mvp</span>
+              <span class="tag tag-blue tag-macro" data-tag="macro"><b class="tag-mark">＋</b> Макроэкономика</span>
+            </div>
+          </article>
+
+          <article class="topic-card topic-card-mvp" data-card-animation="mvp">
+            <h3>Начинай<br />с главного</h3>
+            <p class="mvp-definition">
+              <span class="mvp-chip">MVP</span>
+              <button class="star-badge" type="button" aria-expanded="false" aria-describedby="mvp-tooltip">✦</button>
+              <span class="mvp-definition-copy">— это первая рабочая<br />версия приложения, в которой<br />есть только самое нужное<br />для его проверки.</span>
+            </p>
+            <span class="mvp-tooltip" id="mvp-tooltip" role="tooltip">
+              MVP (Minimum Viable Product) — минимально жизнеспособный продукт. Это первая рабочая версия, на которой можно проверить идею с пользователями
+            </span>
+          </article>
+
+          <article class="topic-card topic-card-stack" data-card-animation="stack">
+            <h3>Листай статью<br />как карточки</h3>
+            <div class="article-stack" aria-label="Пример карточек статьи">
+              <article class="stack-sheet" data-stack-index="0">
+                <div class="sheet-content">
+                  <strong>Зачем запускать продукт, если он ещё не готов?</strong>
+                  <p>Представь: ты полгода делаешь приложение для поиска попутчиков, добавляешь карту, чат и рейтинг. А после запуска выясняется, что люди вообще не хотят ездить с незнакомцами. Это можно было проверить раньше: предложить людям оставить маршрут и посмотреть, сколько из них действительно договорятся о поездке.</p>
+                </div>
+              </article>
+              <article class="stack-sheet" data-stack-index="1">
+                <div class="sheet-content">
+                  <strong>Что оставить в первой версии?</strong>
+                  <p>Только то, что помогает человеку решить основную задачу. Для сервиса попутчиков достаточно указать маршрут и связаться с тем, кто едет туда же.</p>
+                </div>
+              </article>
+              <article class="stack-sheet" data-stack-index="2">
+                <div class="sheet-content">
+                  <strong>Чем MVP отличается от прототипа?</strong>
+                  <p>Прототип помогает понять, удобно ли пользоваться будущим продуктом. MVP уже решает задачу и показывает, будут ли люди пользоваться им в реальной ситуации.</p>
+                </div>
+              </article>
+              <article class="stack-sheet" data-stack-index="3">
+                <div class="sheet-content">
+                  <strong>Можно ли запустить MVP без приложения?</strong>
+                  <p>Да. Если ты вручную подбираешь попутчиков и помогаешь им договориться, люди уже получают услугу. Так можно проверить спрос до разработки.</p>
+                </div>
+              </article>
+              <article class="stack-sheet" data-stack-index="4">
+                <div class="sheet-content">
+                  <strong>Что смотреть после запуска?</strong>
+                  <p>Смотри, что люди сделали: оставили маршрут, связались с попутчиком, договорились о поездке или вернулись позже. Так видно, на каком шаге они останавливаются.</p>
+                </div>
+              </article>
+            </div>
+          </article>
+
+          <article class="topic-card topic-card-questions" data-card-animation="questions">
+            <h3>Выбирай, во что<br />углубиться</h3>
+            <div class="question-list" aria-label="Вопросы для изучения">
+              <div class="question-track">
+                <span><b>＋</b> Откуда взялась идея MVP?</span>
+                <span><b>＋</b> Как стартапы проверяли спрос<br />до появления MVP?</span>
+                <span><b>＋</b> Почему видео Dropbox считают<br />примером MVP?</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="topic-card topic-card-symbols" data-card-animation="symbols">
+            <h3>Или просто<br />листай дальше</h3>
+            <div class="symbols" aria-hidden="true">
+              <i>×</i><i>＋</i><i>＋</i><i>×</i><i>×</i><i>＋</i><i>＋</i><i>×</i><i>＋</i><i>×</i><i>＋</i>
+            </div>
+          </article>
+
+          <article class="topic-card topic-card-conclusion">
+            <h3>Посмотри,<br />откуда выводы</h3>
+            <div class="article-preview">
+              <div class="preview-link">
+                <span class="search-icon" aria-hidden="true">
+                  <span></span>
+                </span>
+                <strong>Перейти к статье</strong>
+              </div>
+              <div class="preview-copy"><span>MVP</span> — это первая<br />версия приложения, в которой</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta" id="access">
+        <h2>Начни с любопытства.<br />Выйди с новым знанием.</h2>
+        <p>
+          blix — для тех, кому надоело закрывать телефон с мыслью<br />
+          «куда опять ушло время?». Здесь можно переключиться<br />
+          и заодно разобраться в чём-то новом.
+        </p>
+        <div class="final-actions">
+          <a class="button button-dark" href="#top">получить ранний доступ <span aria-hidden="true">→</span></a>
+          <button class="button button-disabled" type="button" disabled>уведомить о выпуске <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <footer class="site-footer" id="contacts">
+        <div class="footer-blur" aria-hidden="true">
+          <div class="footer-blur-orb"></div>
+        </div>
+        <div class="footer-logo" aria-label="blix">blix</div>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#app">Приложение</a>
+          <a href="#contacts">Контакты</a>
+          <a href="#mvp">MVP</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>
